@@ -1,4 +1,4 @@
-## SafeSpeak Backend (FastAPI)
+## Guardia Backend (FastAPI)
 
 Real-time audio-based threat detection backend for Android/React Native clients. Receives short audio chunks (2–3s), performs speech-to-text (Whisper with Vosk fallback), NLP threat intent classification (DistilBERT zero-shot + keywords), frequency-based anomaly detection (librosa), and logs alerts to Firestore with optional FCM push notifications.
 
