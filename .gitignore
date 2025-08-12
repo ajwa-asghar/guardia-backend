@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+.env
+
+# Cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local development
+.vscode/
+.idea/
+
+# Credentials
+firebase-credentials.json
+
+# Media files
+*.wav
+*.mp3
+
+# Logs
+*.log.venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+*.so

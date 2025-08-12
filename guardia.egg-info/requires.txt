@@ -1,0 +1,17 @@
+fastapi
+firebase-admin
+pytest
+httpx
+python-multipart
+soundfile
+numpy
+uvicorn
+python-jose[cryptography]
+pydantic
+librosa
+
+[test]
+pytest-asyncio
+pytest-cov
+pytest-mock
+requests
